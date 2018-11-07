@@ -1,3 +1,7 @@
+                                          Mobile Assistant for Cryptocurrency Markets
+                                             Berkay Çınar, Bilge Nas & Celal Şahin
+               c1511013@student.cankaya.edu.tr, c1411042@student.cankaya.edu.tr, c1411056@student.cankaya.edu.tr
+
 # **Literature Review for Mobile Assistant for Cryptocurrency Markets**
 
 ### **Abstract**
