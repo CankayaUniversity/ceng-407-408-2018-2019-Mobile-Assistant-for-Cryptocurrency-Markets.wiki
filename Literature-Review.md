@@ -76,7 +76,7 @@ One of the effects is called reinforcement effect. This means that, if specific 
 
 By the date 05 November 2018, according to the coinmarketcap.com, Bitcoin has the most market capitalization among other cryptocurrencies with percentage of 31.01%. Below there is a figure.
 
-![image alt text](https://lh4.googleusercontent.com/9SCPoCBe08SyF7wK-rRVmUWQmnzqKaavWs7Qxvaav_wHeLUl7QT7cB_WQKp7C-kzKOta_yEw4Pj4LdOUgGJjPFx7-Xmt-K3PgW1_=w1920-h980)
+![image alt text](https://i.hizliresim.com/QLgYyV.png)
 
 *Figure 1 – Volume of Bitcoin from coinmarketcap.com (05.11.2018)*
 
