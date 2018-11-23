@@ -78,6 +78,8 @@ Software Requirements Specification
 
 4. [References](#ref)
 
+## List of Tables
+* Table 1 - Glossary
 ## List of Figures
 * Figure 1 - List Markets Use Case Diagram
 * Figure 2 - List Coins Use Case Diagram
