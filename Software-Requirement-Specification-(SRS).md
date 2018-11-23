@@ -14,17 +14,80 @@ Software Requirements Specification
 
 **23.11.2018**
 
-** ****Table of Contents**
+## **Table of Contents**
 
-[[TOC]]
+1. [Introduction](#intro)
 
-**1. Introduction**
+1.1. [Purpose](#prp)
 
-## **1.1. Purpose**
+1.2. [Scope](#scp)
+
+1.3. [Glossary](#glo)
+
+1.4. [Overview](#ovw)
+
+2. [Overall Description](#od)
+
+2.1. [Product Perspective](#pp)
+
+2.2. [Product Functions](#pf)
+
+2.3. [Development Methodology](#dm)
+
+2.4. [Operating Environment](#oe)
+
+2.5. [User characteristics](#uc)
+
+2.5.1. [General User](#gu)
+
+3. [Requirements Specification](#res)
+
+3.1. [External Interface Requirements](#eir)
+
+3.1.1. [User Interfaces](#ui)
+
+3.1.2. [Hardware Interfaces](#hi)
+
+3.1.3. [Software Interfaces](#si)
+
+3.1.4. [Communication Interfaces](#ci)
+
+3.2. [Functional Requirements](#fr)
+
+3.2.1. [List Markets Use Case](#listm)
+
+3.2.2. [List Coins Use Case](#listc)
+
+3.2.3. [Find Best Path to Profit Use Case](#path)
+
+3.3. [Performance Requirements](#pr)
+
+3.4. [Software System Attributes](#ssa)
+
+3.4.1. [Portability](#prt)
+
+3.4.2. [Performance](#perf)
+
+3.4.3. [Usability](#usb)
+
+3.4.4. [Adaptability](#adp)
+
+3.4.5. [Scalability](#scb)
+
+3.5. [Safety Requirements](#safr)
+
+4. [References](#ref)
+
+
+
+
+# **1. Introduction <a name="intro"></a>**
+
+## **1.1. Purpose <a name="prp"></a>**
 
 The purpose of this document is to describe Mobile Assistant for Cryptocurrency Markets application. This application is intended to help cryptocurrency enthusiasts to access order books of cryptocurrency stock markets, give insights with comparisons by visualizing specific cryptocurrency data, and help users to find the most profitable exchange among cryptocurrencies and stock markets by analysing various stock markets’ prices for currencies and fee policies of markets. This document defines this product’s details by covering requirement specifications, user characteristics, selected methodology for development, and interfaces. Also, this document defines system constraints and concerns of stakeholders.
 
-## **1.2. Scope**
+## **1.2. Scope <a name="scp"></a>**
 
 With the interest to cryptocurrencies growing day by day, more people started to ponder about how to make significant profit by trading those virtual currencies using stock market websites which are being used to buy/sell cryptocurrencies, like how people trade foreign exchange using real money. Unlike the people who knows "tricks" and methodologies to profit using those currencies, there are still a lot of people who are interested in trading, but don’t know what to do and which to learn for earning money. 
 
@@ -32,7 +95,7 @@ This application’s main concern is to help people who have the desire to track
 
 Using the assistant, users can find their favourite trading market by checking and comparing order books and fee policies of stock markets and gain an insight of their favourite crypto coins by reviewing price history of them. 
 
-## **1.3. Glossary**
+## **1.3. Glossary <a name="glo"></a>**
 
 <table>
   <tr>
@@ -69,31 +132,31 @@ Using the assistant, users can find their favourite trading market by checking a
 
 Table 1 – Glossary
 
-## **1.4. Overview**
+## **1.4. Overview <a name="owd"></a>**
 
 Below this section in the first part, the document includes a perspective of the product, user characteristics and suited development methodology in terms of specifications of product. In the second part, functional and non-functional requirements analysis, use cases, interfaces and system attributes are included.
 
-**2. Overall Description**
+# **2. Overall Description <a name="od"></a>**
 
-## **2.1. Product Perspective**
+## **2.1. Product Perspective <a name="pp"></a>**
 
 Cryptocurrency works independently of the banking system. It can be used like cash in many countries. The application evaluates crypto coin and analyses it according to many criteria. In the light of the information provided by this system, users can easily find the way to sell or buy goods or services and system gives users an advantage over this aspect. In this application, we develop a mobile assist for cryptocurrency market that can be easily used by users.
 
-## **2.2. Product Functions**
+## **2.2. Product Functions <a name="pf"></a>**
 
 This system is a simple and powerful cryptocurrency portfolio application, in which you can track bitcoin and many altcoin market prices. Users do not have any registration process. It has an easy view to see your cryptocurrency investments on the Android platform and to have more details. Using stock markets’ API modules, we can check latest status of stock markets and currencies. We expect users to encounter a stock market list at first. Users select a market from the market list and according to this, the application gives a list under the name of the currency list. This list has an up-to-date price list that can be easily seen, and the list can be sorted according to the market value of the currency. It also includes the information section of the market they choose. Features such as current and past pricing, fee prices, volume and exchange info are available. The user has an option under the time-range name to see the performance of the currency in different time periods. In short, the system can help users determine the trend direction and see what the current market situation
 
-## **2.3. Development Methodology**
+## **2.3. Development Methodology <a name="dm"></a>**
 
 We plan to use Scrum when developing this project. Scrum is an administrative model with very simple rules. It is implemented for the management of complex software projects that are open to change. Scrum does not specify the steps to be followed in detail in the project and instead offers a flexible management with a few simple but important rules. Scrum includes daily meetings and project process are divided into sprints. The most important advantage is the short sprints and dealing with the changes thanks to the feedbacks in an efficient way.
 
-## **2.4. Operating Environment**
+## **2.4. Operating Environment <a name="oe"></a>**
 
 The software of the product will be designed for the Android platform. It can work on any phone with Android operating system.
 
-## **2.5. User characteristics**
+## **2.5. User characteristics <a name="uc"></a>**
 
-### **2.5.1.** General User
+### **2.5.1. General User <a name="gu"></a>**
 
 **2.5.1.1. **The user must read and understand the English language as the application is English-based.
 
@@ -101,29 +164,29 @@ The software of the product will be designed for the Android platform. It can wo
 
 **2.5.1.3.** The user is expected to use the system to obtain and analyse information.
 
-**3. Requirements Specification**
+# **3. Requirements Specification <a name="res"></a>**
 
-## **3.1. External Interface Requirements**
+## **3.1. External Interface Requirements <a name="eir"></a>**
 
-### **3.1.1.** **User Interfaces**
+### **3.1.1.** **User Interfaces <a name="ui"></a>**
 
 The application will be running on Android platform. Besides the main menu, this program also will have several GUI structures for some of the features like when listing markets/coins, showing best path and searching.
 
-### **3.1.2. Hardware Interfaces**
+### **3.1.2. Hardware Interfaces <a name="hi"></a>**
 
 There will be no need for implementing any hardware interfaces for this product.
 
-### **3.1.3. Software Interfaces**
+### **3.1.3. Software Interfaces <a name="si"></a>**
 
 The application will work on Android, hence there will be no need for any additional software interfaces besides the operating system.
 
-### **3.1.4. Communication Interfaces** 
+### **3.1.4. Communication Interfaces <a name="ci"></a>** 
 
 Because the data will be pulled from the APIs, a stable internet connection will be required.
 
-## **3.2. Functional Requirements**
+## **3.2. Functional Requirements <a name="fr"></a>**
 
-### **3.2.1. List Markets Use Case**
+### **3.2.1. List Markets Use Case <a name="listm"></a>**
 
 * Show a list of markets
 
@@ -155,7 +218,7 @@ Figure 1 shows the use case diagram that a user can perform during market listin
 
     2. User can see cryptocurrencies supported in the selected stock market. 
 
-### **3.2.2. List Coins Use Case**
+### **3.2.2. List Coins Use Case <a name="listc"></a>**
 
 * Show a list of coins
 
@@ -187,7 +250,7 @@ Figure 2 above shows the use case diagram that a user can perform during coin li
 
     2. User can see a price history of selected coin in a market.
 
-### **3.2.3. Find Best Path to Profit Use Case**
+### **3.2.3. Find Best Path to Profit Use Case <a name="path"></a>**
 
 * Select input and output coin/currency
 
@@ -215,7 +278,7 @@ Figure 3 shows the use case diagram that a user can perform during best profitab
 
 3. User shall be prompted with possible exchange route according to the selections that user made earlier.
 
-## **3.3. Performance Requirements**
+## **3.3. Performance Requirements <a name="pr"></a>**
 
 Our product runs on Android Environment; therefore, minimum system requirements are as
 
@@ -229,19 +292,19 @@ follows:
 
 4) Stable Internet Connection
 
-## **3.4. Software System Attributes**
+## **3.4. Software System Attributes <a name="ssa"></a>**
 
-### **3.4.1. Portability**
+### **3.4.1. Portability <a name="prt"></a>**
 
 * The product works with Android devices, therefore any device that uses Android version 6.0 or above and satisfies the performance requirements will be suitable.
 
-### **3.4.2. Performance**
+### **3.4.2. Performance <a name="perf"></a>**
 
 * Performance can be changed due to the internet connection at that moment. If there is no internet connection, application will not work properly.
 
 * Because application pulls data from APIs to show the current state of digital currencies, the states will change regularly. As a result, prices will change over time.
 
-### **3.4.3. Usability**
+### **3.4.3. Usability <a name="usb"></a>**
 
 * The product is expected to be used by who are interested in cryptocurrencies. Users will experience this application with the help of mobile devices.
 
@@ -251,19 +314,19 @@ follows:
 
 * Application should have a plain and simple design for users.
 
-### **3.4.4. Adaptability**
+### **3.4.4. Adaptability <a name="adp"></a>**
 
 * New stock markets and crypto coins are entering the market every day. Therefore, new stock markets and crypto coins can be added.
 
-### **3.4.5. Scalability**
+### **3.4.5. Scalability <a name="scb"></a>**
 
 * Since this product is for mobile devices, multiple users can access this application from their devices. 
 
-## **3.5 Safety Requirements**
+## **3.5 Safety Requirements <a name="safr"></a>**
 
 * Giving investment advices is illegal in Turkey unless the advisor is not qualified [6]. Hence, anything shown in the application should not classified as an investment advice.
 
-**4. References**
+# **4. References <a name="ref"></a>**
 
  [1] What is an API, Mulesoft (online) [https://www.mulesoft.com/resources/api/what-is-an-api](https://www.mulesoft.com/resources/api/what-is-an-api)
 
