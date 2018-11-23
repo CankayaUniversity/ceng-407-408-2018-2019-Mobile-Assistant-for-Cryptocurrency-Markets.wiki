@@ -78,8 +78,10 @@ Software Requirements Specification
 
 4. [References](#ref)
 
-
-
+## List of Figures
+* Figure 1 - List Markets Use Case Diagram
+* Figure 2 - List Coins Use Case Diagram
+* Figure 3 - Find Best Path To Profit Use Case Diagram
 
 # **1. Introduction <a name="intro"></a>**
 
