@@ -1,19 +1,10 @@
-**ÇANKAYA UNIVERSITY**
 
-Software Requirements Specification
 
-*Mobile Assistant for Cryptocurrency Markets*
+# Software Requirements Specification
 
-**Berkay Çınar – 201511013**
-
-**Celal Şahin – 201411056**
-
-**Bilge Nas – 201411042**
-
-**Advisor: Dr. Faris Serdar Taşel**
-
-**23.11.2018**
-
+                                          Mobile Assistant for Cryptocurrency Markets
+                                             Berkay Çınar, Bilge Nas & Celal Şahin
+               c1511013@student.cankaya.edu.tr, c1411042@student.cankaya.edu.tr, c1411056@student.cankaya.edu.tr
 ## **Table of Contents**
 
 1. [Introduction](#intro)
