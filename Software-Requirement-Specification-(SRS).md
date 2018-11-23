@@ -200,7 +200,7 @@ Because the data will be pulled from the APIs, a stable internet connection will
 
 **Brief Description**
 
-![image alt text](image_0.png)
+![image alt text](https://s2.eksiup.com/d001bab12154.png)
 
 Figure 1 – List Markets Use Case Diagram
 
@@ -232,7 +232,7 @@ Figure 1 shows the use case diagram that a user can perform during market listin
 
 **Brief Description**
 
-![image alt text](image_1.png)
+![image alt text](https://s2.eksiup.com/26d194666438.png)
 
 Figure 2 – List Coins Use Case Diagram
 
@@ -260,7 +260,7 @@ Figure 2 above shows the use case diagram that a user can perform during coin li
 
 **Brief Description**
 
-![image alt text](image_2.png)
+![image alt text](https://s2.eksiup.com/e87671cd3234.png)
 
 Figure 3 – Find Best Path to Profit Use Case Diagram
 
