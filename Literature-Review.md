@@ -76,7 +76,7 @@ One of the effects is called reinforcement effect. This means that, if specific 
 
 By the date 05 November 2018, according to the coinmarketcap.com, Bitcoin has the most market capitalization among other cryptocurrencies with percentage of 31.01%. Below there is a figure.
 
-![image alt text](https://i.hizliresim.com/QLgYyV.png)
+![image alt text](https://s2.eksiup.com/b74df32af131.png)
 
 *Figure 1 – Volume of Bitcoin from coinmarketcap.com (05.11.2018)*
 
@@ -92,7 +92,7 @@ Bitcoin’s value can be considered as its exchange rate comparing to other digi
 
 After the accident at Mt. Gox, many altcoins appeared out of nowhere. This results in more and more cryptocurrency exchanges entered in the market. The competition between cryptocurrencies is getting bigger and bigger as well as currency exchanges got much more bitter. Different from USD, only global currency is Chinese Yuan in the cryptocurrency exchange market. There are two major cryptocurrency exchanges between BTC/CNY, BTCChina and OKCoin. BTCChina works only with Chinese Yuan while OKCoin allows both Chinese Yuan and USD. Also, BTC/EUR exchange is considered as well. However, Euro does not have a role as big as USD and CNY but, there is still has a remarkable percentage of trade. The biggest exchange which allows Euro as a currency is Kraken. Kraken has a volume about 3.3%. [13]
 
-![image alt text](https://lh6.googleusercontent.com/OYH6Y3iy3rndAqBTCOp6yiMkV2K81HEF7pL6IwtEZxa0Qf6zJJnfiY0V6l1Eo20ZQgT1ehLvkO7gMHCx7sNsPOrOwM6v0n1pqhGk=w1920-h980-rw)
+![image alt text](https://s2.eksiup.com/1b00795e6893.png)
 
 *Figure 2 – Most popular cryptocurrency markets from cryptocoincharts.info (05.11.2018)*
 
