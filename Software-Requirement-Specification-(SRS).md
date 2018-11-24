@@ -147,11 +147,11 @@ We plan to use Scrum when developing this project. Scrum is an administrative mo
 
 The software of the product will be designed for the Android platform. It can work on any phone with Android operating system.
 
-## **2.5. User characteristics <a name="uc"></a>**
+## 2.5. User characteristics <a name="uc"></a>**
 
 ### **2.5.1. General User <a name="gu"></a>**
 
-**2.5.1.1. **The user must read and understand the English language as the application is English-based.
+**2.5.1.1. The user must read and understand the English language as the application is English-based.
 
 **2.5.1.2.** The user is expected to use the Market Application.
 
