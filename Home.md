@@ -4,6 +4,6 @@
 * [Project Work Plan](https://docs.google.com/spreadsheets/d/1vRs2WnN012DOnFzRFQGg-krhfJ_JsCCg5q2-gRjkgqI/edit#gid=0)
 * [Literature Review](https://github.com/CankayaUniversity/ceng-407-408-Mobile-Assistant-for-Cryptocurrency-Markets/wiki/Literature-Review)
 * [Software Requirements Specification (SRS)](https://github.com/CankayaUniversity/ceng-407-408-Mobile-Assistant-for-Cryptocurrency-Markets/wiki/Software-Requirement-Specification-(SRS))
-* Project Website
+* [Project Website](https://bilgenas.github.io/mobileassistforcryptomarkets.github.io/)
 * Software Design Document (SDD)
 * Project Report
