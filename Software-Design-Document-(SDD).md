@@ -42,11 +42,35 @@ Software Design Document
 
 2.2.4. [Assistant Menu](#ass)
 
-2.3. [Activity Diagram](#actd)
+2.3. [Activity Diagram](#act)
 
-**1. Introduction <a name="intro"></a>**
+2.4. [Work Load](#wwl)
 
-## **1.1. Purpose <a name="prp"></a>**
+3. [Use Case Realizations](#ucr)
+
+3.1. [Brief Description of Block Diagram](#diagb)
+
+3.1.1. [GUI](#ugui)
+
+3.1.2. [Data Source](#udata)
+
+3.1.3. [Assistant Structure](#ustrc)
+
+3.1.4. [User](#uuser)
+
+4. [Graphical Interface Design](#guib)
+
+4.1. [Overview of Interface](#govw)
+
+4.2. [Main Menu Design](#gmmenu)
+
+4.3. [Assistant Design](#gassist)
+
+5. [References](#ref)
+
+#  **1. Introduction <a name="intro"></a>**
+
+##  **1.1. Purpose <a name="prp"></a>**
 
 The purpose of this document is to describe "Mobile Assistant for Cryptocurrency Markets" application.
 
@@ -70,7 +94,7 @@ We will use React Native to build the graphical user interface (GUI) of the appl
 
 In the backend side, we will use NodeJS to develop necessary things such as AI algorithms and exchange chain finding. Also, with NodeJS we can pull data from various stock markets using their API modules. NodeJS is a JavaScript run-time environment which is built on Google Chrome’s V8 JavaScript engine. NodeJS is used in web programming and web applications [2].
 
-**1.3. Glossary <a name="glo"></a>**
+##  **1.3. Glossary <a name="glo"></a>**
 
 <table>
   <tr>
@@ -135,7 +159,7 @@ Section 5 is the "References" that are used in the document.
 
 As computer engineer students who have interest in cryptocurrencies, our aim is to develop a mobile application that tracks various markets to obtain values of different crypto coins from different crypto markets. As enthusiasts of cryptocurrency, we want to assist people with the help of this project by showing users best pathway to profit. Also, with the development of mobile applications becoming more "popular", a project which includes mobile development can make us enthusiastic about new solutions for mobile development.
 
-**2. Architecture Design <a name="arcd"></a>**
+# **2. Architecture Design <a name="arcd"></a>**
 
 ## **2.1. Class Diagram <a name="cd"></a>**
 
@@ -245,7 +269,7 @@ Post Conditions: None
 
 Priority: High
 
-## **2.3. Activity Diagram <a name="actd"></a>**
+## **2.3. Activity Diagram <a name="act"></a>**
 
 ![image alt text](https://files.catbox.moe/rvoo1i.png)
 
@@ -256,7 +280,7 @@ If the user selects to enter market list, he/she shall be greeted by a list of c
 If the user wants to see coin list, he/she shall be greeted by a list of various cryptocurrencies which is generated from several stock market’s API modules to pull data about the cryptocurrencies these markets support. If user wants to sort coins, he/she uses filter option to select attributes. Then, user shall be granted with a list of coins sorted by these attributes. User can tap on a coin to learn more information about it. If so, then user shall be granted with a list of supported markets and price information with price history.
 
 If the user selects to find profitable exchange chains, he/she shall be greeted by an assistant menu. In this menu, user shall select an input and an output currency that he/she wants to exchange and shall select the markets that user wants to operate on. Then, user shall be granted with a list of possible exchange paths which are most profitable in selected attributes.
-## **2.4. Work Load**
+## **2.4. Work Load <a name="wwl">**
 
 ![image alt text](https://files.catbox.moe/pzv87p.png)
 
@@ -318,41 +342,41 @@ As seen in the Gantt chart, there is a process in which all members are responsi
 </table>
 
 
-**3. Use Case Realizations**
+# **3. Use Case Realizations <a name="ucr"></a>**
 
 ![image alt text](https://files.catbox.moe/ylhmrr.png)
 
 Figure 3 – Block Diagram
 
-## **3.1. Brief Description of Block Diagram**
+## **3.1. Brief Description of Block Diagram <a name="diagb"></a>**
 
 Components of the Mobile Assistant for Cryptocurrency Markets are denoted in the figure 3. There are four main components of the system. These main components have sub-components of their own.
 
-### **3.1.1.** **GUI**
+### **3.1.1.** **GUI <a name="ugui"></a>**
 
 Model of the GUI is necessary for actors to interact within the system’s functions. There are four sub-components for GUI which are Main Menu, Market List, Coin List and Assistant. Main menu is the initial page of the system, popular cryptocurrencies such as Bitcoin, Litecoin will be shown here with their momentary values. In Main Menu, user can select for markets section to see a list of markets, can select for coin list to see a list of coins and user can select assistant. In Market List, user will see a list of stock markets. User can choose a stock market by tapping desired market to see information about market which can be market capitalization, volume, transaction fee and prices of the crypto coins available to that market etc. In Coin List, user will see a list of crypto coins. User can choose a crypto coin by tapping desired coin to see detailed information about that coin which can be market capitalization, price, volume etc. In Assistant, user will see a section that requires input and output coin and user will see a list of markets with corresponding checkboxes to them. After user selects input and output coin, again user checks the desired checkboxes of stock markets and taps "Show" button to see the most profitable Exchange route.
 
-### **3.1.2.** **Data Source**
+### **3.1.2.** **Data Source <a name="udata"></a>**
 
 Data source module consists the data that pulled with the help of APIs. These data can be whether stock markets information or information about specific crypto coin. Also, their submodule objects are the contents of the data which can be market capitalization for example.
 
-### **3.1.3.** **Assistant Structure**
+### **3.1.3.** **Assistant Structure <a name="ustrc"></a>**
 
 Assistant Structure module consists the functions necessary for calculating the most profitable pathway. It gets input and output coin and desired markets chosen by user and then shows user the best route to profit. Primary algorithmic of the assistant as follows: Program takes input and output coins as inputs. Then, these coins' current prices get pulled from selected markets' API modules. After that, an AI algorithm calculates the most profitable chains by comparing these coins' price information and fee prices of desired markets. Finally, the program outputs the chains which are the most profitable ones (least expensive ones, perhaps) detected by the algorithm.
 
-### **3.1.4. User**
+### **3.1.4. User <a name="uuser"></a>**
 
 User module is the abilities that user can do within the system. User can interact with the system by tapping what he/she desires. After these interactions, user gets the information from the system.
 
-**4. Graphical Interface Design**
+# **4. Graphical Interface Design <a name="guib"></a>**
 
 In this project, we will use React Native to build the graphical user interface (GUI) of the applications supported by iOS and Android.
 
-## **4.1. Overview of Interface**
+## **4.1. Overview of Interface <a name="govw"></a>**
 
 User enters to the system by tapping the application’s icon. After the entrance, main menu will be introduced to the user with two sections. Coins and Markets divided to two for simplicity. Also, participant can select market or coin to see specified details. Lastly, application has an Assistant section which is described below.
 
-## **4.2. Main Menu Design**
+## **4.2. Main Menu Design <a name="gmmenu"></a>**
 
 User can select between coins and markets section to see various coins and markets which is supported by the application. By default, popular coins will be displayed here with their concurrent prices and percentage change. There will be a search engine to find the specific coin or market by entering from keyboard. Also, in the search engine, if no letter is entered, all coins and markets will be displayed. User can select coin from there and add it to the coin list on the main menu if he/she wants. Example images are below.
 
@@ -370,7 +394,7 @@ If specific coin is selected by user, its detailed information will be displayed
 
 Figure 6 – Coin Detailed Information Image
 
-## **4.3. Assistant Design**
+## **4.3. Assistant Design <a name="gassist"></a>**
 
 If user entered to the Assistant, application ask participant to enter input and output currency and a list of markets will be shown which are supported by the system with the corresponding checkboxes to them. After user enters input and output currency, user selects desired markets by checking the checkboxes. After the selections, participant taps the "Find Possible Chains" button to see possible paths to profit. Example images are below.
 
@@ -382,7 +406,7 @@ Figure 7 – Assistant Screen Image
                         
 Figure 8 – Assistant Page After Calculations Image
 
-**5. References**
+# **5. References <a name="ref"></a>**
 
 [1] What is React Native?, O’Reilly (online) https://www.oreilly.com/library/view/learning-react-native/9781491929049/ch01.html
 
