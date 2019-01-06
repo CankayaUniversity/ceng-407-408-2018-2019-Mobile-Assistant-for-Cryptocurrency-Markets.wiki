@@ -10,4 +10,4 @@
 * [Software Requirements Specification (SRS)](https://github.com/CankayaUniversity/ceng-407-408-Mobile-Assistant-for-Cryptocurrency-Markets/wiki/Software-Requirement-Specification-(SRS))
 * [Project Website](https://bilgenas.github.io/mobileassistforcryptomarkets.github.io/)
 * [Software Design Document (SDD)](https://github.com/CankayaUniversity/ceng-407-408-Mobile-Assistant-for-Cryptocurrency-Markets/wiki/Software-Design-Document-(SDD))
-* Project Report
+* [Project Report](https://github.com/CankayaUniversity/ceng-407-408-Mobile-Assistant-for-Cryptocurrency-Markets/blob/master/ceng407-projectreport.pdf)
