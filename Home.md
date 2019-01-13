@@ -11,4 +11,4 @@
 * [Project Website](https://bilgenas.github.io/mobileassistforcryptomarkets.github.io/)
 * [Software Design Document (SDD)](https://github.com/CankayaUniversity/ceng-407-408-Mobile-Assistant-for-Cryptocurrency-Markets/wiki/Software-Design-Document-(SDD))
 * [Project Report](https://github.com/CankayaUniversity/ceng-407-408-Mobile-Assistant-for-Cryptocurrency-Markets/blob/master/ceng407-mobileassistantprojectreport.pdf)
-* [Project Presentation(407)](https://github.com/CankayaUniversity/ceng-407-408-Mobile-Assistant-for-Cryptocurrency-Markets/blob/master/Ceng407_Presentationv2.pdf)
+* [Project Presentation(407)](https://github.com/CankayaUniversity/ceng-407-408-Mobile-Assistant-for-Cryptocurrency-Markets/blob/master/Ceng407_Presentationv3.pdf)
