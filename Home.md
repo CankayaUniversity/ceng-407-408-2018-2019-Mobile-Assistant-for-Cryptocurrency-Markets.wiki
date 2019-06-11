@@ -15,4 +15,4 @@
 * [Project Presentation_407](https://github.com/CankayaUniversity/ceng-407-408-Mobile-Assistant-for-Cryptocurrency-Markets/blob/master/Ceng407_Presentation.pdf)
 * [Project Report_408](https://github.com/CankayaUniversity/ceng-407-408-Mobile-Assistant-for-Cryptocurrency-Markets/blob/master/ceng408-mobileassistantprojectreport.pdf)
 * [Project Poster_408](https://github.com/CankayaUniversity/ceng-407-408-Mobile-Assistant-for-Cryptocurrency-Markets/blob/master/Project_Poster.pptx)
-* [Project Video]
+* [Project Video](https://www.youtube.com/watch?v=FzVNvog7e5Q)
